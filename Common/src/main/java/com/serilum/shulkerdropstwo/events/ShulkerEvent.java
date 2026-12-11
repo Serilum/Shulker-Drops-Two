@@ -1,6 +1,6 @@
 package com.serilum.shulkerdropstwo.events;
 
-import com.natamus.collective.functions.TaskFunctions;
+import com.serilum.collective.functions.TaskFunctions;
 import com.serilum.shulkerdropstwo.config.ConfigHandler;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.damagesource.DamageSource;

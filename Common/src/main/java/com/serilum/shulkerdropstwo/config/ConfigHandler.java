@@ -1,6 +1,6 @@
 package com.serilum.shulkerdropstwo.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.shulkerdropstwo.util.Reference;
 
 import java.util.Arrays;

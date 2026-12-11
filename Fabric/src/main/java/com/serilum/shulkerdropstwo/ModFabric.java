@@ -1,8 +1,8 @@
 package com.serilum.shulkerdropstwo;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveEntityEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveEntityEvents;
 import com.serilum.shulkerdropstwo.events.ShulkerEvent;
 import com.serilum.shulkerdropstwo.util.Reference;
 import net.fabricmc.api.ModInitializer;

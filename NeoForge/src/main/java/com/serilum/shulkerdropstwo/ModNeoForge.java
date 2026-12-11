@@ -1,7 +1,7 @@
 package com.serilum.shulkerdropstwo;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.shulkerdropstwo.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.shulkerdropstwo.neoforge.events.NeoForgeShulkerEvent;
 import com.serilum.shulkerdropstwo.util.Reference;
